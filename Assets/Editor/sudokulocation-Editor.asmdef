@@ -1,0 +1,10 @@
+{
+  "name": "sudokulocation-Editor",
+  "references": [
+    "sudokulocation"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
